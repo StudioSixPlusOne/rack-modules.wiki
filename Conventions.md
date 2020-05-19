@@ -21,5 +21,16 @@ I like limiting the number of standards used.
 - MattCollier is QA, If you don't agree with his requests, please discuss with him until a solution is found
 - All Github automated test shall pass
 
+### Unit testing
+
+unit tests are based on squink-labs code, https://github.com/squinkylabs/SquinkyVCV/blob/master/docs/unit-test.md
+
+to run the tests on Linux or windows with mysys:
+
+``` make clean cleantest test ```
+followed by 
+``` ./test.exe```
+
+
 
 
