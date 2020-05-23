@@ -31,6 +31,13 @@ to run the tests on Linux or windows with mysys:
 followed by 
 ``` ./test.exe```
 
+### Performance testing
 
+unit tests are based on squink-labs code
 
+to run the tests on Linux or windows with mysys:
+
+``` make clean cleantest perf ```
+followed by 
+``` ./perf.exe```
 
